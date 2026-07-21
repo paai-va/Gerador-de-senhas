@@ -36,4 +36,4 @@ Digite o tamanho da senha: 10
 Senha gerada: abcdefghi@
 
 ## Autor
-Feito por Matheus - https://github.com/paai-va
+Feito por Matheus - https://github.com/paai-va - https://www.linkedin.com/in/matheus-paiva-36a89b402/
